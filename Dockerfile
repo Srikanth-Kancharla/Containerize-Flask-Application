@@ -4,11 +4,11 @@ FROM python:3.9-slim
 # Set the working directory
 WORKDIR /app
 
-# Copy project files into the container
-COPY . /app
-
 # Install dependencies
 RUN pip install -r requirements.txt
+
+# Copy project files into the container
+COPY . /app
 
 # Expose port 5000 for Flask
 EXPOSE 5000
