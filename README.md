@@ -6,7 +6,9 @@ COPY . /app - Copies project files to the container.
 RUN pip install -r requirements.txt - Installs dependencies.
 EXPOSE 5000 - Opens port 5000 for external access.
 CMD ["python", "app.py"] - Runs the Flask app.
+
 Building and Running the Docker Container
+
 Step 1: Build the Docker Image
 Run this command in the terminal:
 
